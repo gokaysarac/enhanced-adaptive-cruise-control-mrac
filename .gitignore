@@ -1,0 +1,15 @@
+# MATLAB / Simulink build artefacts
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.original
+*.mexw64
+*.mexa64
+*.mexmaci64
+codegen/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
